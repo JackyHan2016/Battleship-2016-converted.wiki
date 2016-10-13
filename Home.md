@@ -1,6 +1,6 @@
 # Welcome to the Battleship-2016-converted wiki!
 
-Missing Code Documentation
+## Missing Code Documentation
 * LoadMusic (GameResources.cs)
 * ShowLoadingScreen (GameResources.cs)
 * PlaySwinGameIntro (GameResources.cs)
